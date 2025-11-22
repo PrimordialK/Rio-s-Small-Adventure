@@ -23,6 +23,7 @@ public class CanvasManager : MonoBehaviour
     public GameObject mainMenuPanel;
     public GameObject settingsPanel;
     public GameObject pauseMenuPanel;
+    public GameObject victoryPanel;
 
     [Header("Text Elements")]
     public TMP_Text livesText;
@@ -104,5 +105,14 @@ public class CanvasManager : MonoBehaviour
     void Update()
     {
         
+    }
+
+    public void ShowVictoryMenu()
+    {
+        if (victoryPanel)
+        {
+            victoryPanel.SetActive(true);
+            Time.timeScale = 0f; // Pause the game
+        }
     }
 }

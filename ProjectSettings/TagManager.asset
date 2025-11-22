@@ -5,6 +5,10 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ocean
+  - MovingPlatform
+  - LaunchPad
+  - Barrel
+  - VictoryPoint
   layers:
   - Default
   - TransparentFX

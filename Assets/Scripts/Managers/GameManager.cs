@@ -33,7 +33,7 @@ public class GameManager : MonoBehaviour
     private float staminaRegenTimer = 0f;
 
     #region Stats
-    private int _lives = 3;
+    private int _lives = 1;
     private int _score = 0;
     private int _stamina = 100;
 
